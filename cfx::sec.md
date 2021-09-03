@@ -2,10 +2,14 @@
 
 section thing
 
-arguments
-* std::string body - the body content
-* std::string title - the title content
-* dye::R\<std::string\> (*f)(std::string) - the color.h function for color
+functions
+* body(std::string body)
+  * body: the content
+ adds a new line to show
+* show(std::string title, dye::R<std::string> (*f)(std::string)
+  * title: the title
+  * f: color.h dye::* function
+ shows the section
 
 ```cpp
 // example
@@ -13,9 +17,14 @@ arguments
 #include <string>
 
 int main() {
-    cfx::sec("hello world", "title", sc_white);
+    cfx::sec cs = cfx::sec();
+    cs.body("hello guys");
+    cs.body("this is amazing");
+    cs.body("test 123 123");
+    cs.body("fdjklsajfl;dsafa");
+    cs.show("title", c_info);
     return 0;
 }
 ```
 
-![image](https://i.gyazo.com/184a53563f613a4735466bd0cd5d7460.png)
+![image](https://i.gyazo.com/df3f025a04316c66567ef24f112d4957.png)
