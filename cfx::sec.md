@@ -3,13 +3,11 @@
 section thing
 
 functions
-* body(std::string body)
+* body(std::string body) - adds a new line for showing
   * body: the content
- adds a new line to show
-* show(std::string title, dye::R<std::string> (*f)(std::string)
+* show(std::string title, dye::R<std::string> (*f)(std::string) - shows the section
   * title: the title
   * f: color.h dye::* function
- shows the section
 
 ```cpp
 // example
