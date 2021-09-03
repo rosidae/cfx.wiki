@@ -1,5 +1,6 @@
 # cfx::sec
-## section
+
+section thing
 
 arguments
 * std::string body - the body content
@@ -16,3 +17,5 @@ int main() {
     return 0;
 }
 ```
+
+![image](https://gyazo.com/184a53563f613a4735466bd0cd5d7460)
