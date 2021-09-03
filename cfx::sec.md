@@ -18,4 +18,4 @@ int main() {
 }
 ```
 
-![image](https://gyazo.com/184a53563f613a4735466bd0cd5d7460)
+![image](https://i.gyazo.com/184a53563f613a4735466bd0cd5d7460.png)
