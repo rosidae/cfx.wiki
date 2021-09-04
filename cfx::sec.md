@@ -5,7 +5,7 @@ section thing
 functions
 * body(std::string body) - adds a new line for showing
   * body: the content
-* show(std::string title, dye::R<std::string> (*f)(std::string) - shows the section
+* show(std::string title, dye::R\<std::string\> (*f)(std::string) - shows the section
   * title: the title
   * f: color.h dye::* function
 
