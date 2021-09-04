@@ -7,4 +7,7 @@
 #define cb_info &dye::on_light_yellow
 #define cb_dark_grey &dye::white_on_grey
 #define cb_err &dye::on_red
+#define underline "\033[4m"
+#define blink "\033[5m"
+#define reset "\033[0m"
 ```
