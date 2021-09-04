@@ -8,12 +8,12 @@ if not the library is useless and will break.
 #include <string>
 
 int main() {
-    cfx::info_box info_box = cfx::info_box();
+    cfx::info_sec info_sec = cfx::info_sec();
     cfx::sec sec = cfx::sec();
     cfx::box box = cfx::box();
-    info_box.body("lorem ipsum dolor sit amet");
-    info_box.body("idk the rest");
-    info_box.show("lorem ipsum", c_info, 2);
+    info_sec.body("lorem ipsum dolor sit amet");
+    info_sec.body("idk the rest");
+    info_sec.show("lorem ipsum", c_info, 2);
     sec.body("lorem ipsum dolor sit amet");
     sec.body("idk the rest");
     sec.show("lorem ipsum", c_info);
