@@ -24,4 +24,6 @@ int main() {
 }
 ```
 
-should display ![image](https://i.gyazo.com/6cfbd554eecfbc307a191f0aad2b328f.png)
+should display 
+
+![image](https://i.gyazo.com/6cfbd554eecfbc307a191f0aad2b328f.png)
