@@ -1,6 +1,6 @@
-# cfx::info_box
+# cfx::info_sec
 
-info box thing
+info section thing
 
 functions
 * body(std::string body) - adds a new line for showing
@@ -15,10 +15,10 @@ functions
 #include <string>
 
 int main() {
-    cfx::info_box ibox = cfx::info_box();
-    ibox.body("lorem ipsum dolor sit amet");
-    ibox.body("idk the rest");
-    ibox.show("title", c_blue);
+    cfx::info_sec isec = cfx::info_sec();
+    isec.body("lorem ipsum dolor sit amet");
+    isec.body("idk the rest");
+    isec.show("title", c_blue);
     return 0;
 }
 ```
