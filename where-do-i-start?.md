@@ -1,7 +1,7 @@
 first off. this library requires the user to be using a MONOSPACED FONT.
 if not the library is useless and will break.
 
-#examples
+# example code:
 
 ```cpp
 #include <cfx.h>
