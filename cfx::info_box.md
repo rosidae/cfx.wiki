@@ -5,7 +5,7 @@ info box thing
 functions
 * body(std::string body) - adds a new line for showing
   * body: the content
-* show(std::string title, dye::R<std::string> (*f)(std::string) - shows the info box
+* show(std::string title, dye::R\<std::string\> (*f)(std::string) - shows the info box
   * title: the title
   * f: color.h dye::* function
 
