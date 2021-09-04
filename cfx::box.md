@@ -5,7 +5,7 @@ box thing
 functions
 * body(std::string body) - adds a new line for showing
   * body: the content
-* show(dye::R<std::string> (*f)(std::string), int hpadding = 2) - shows the box
+* show(dye::R\<std::string\> (*f)(std::string), int hpadding = 2) - shows the box
   * f: color.h dye::* function
   * hpadding: horizontal padding 
 
