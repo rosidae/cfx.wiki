@@ -9,5 +9,9 @@
 #define cb_err &dye::on_red
 #define underline "\033[4m"
 #define blink "\033[5m"
+#define italicize "\033[3m"
 #define reset "\033[0m"
+#define memorize "\033[7"
+#define goto "\033[8"
+#define bell "\a"
 ```
