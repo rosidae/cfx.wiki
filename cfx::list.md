@@ -1,13 +1,14 @@
-# cfx::sec
+# cfx::list
 
-box thing
+list thing
 
 functions
-* body(std::string body) - adds a new line for showing
+* list(std::vector\<std::string\> l) - initializes the list that shows when calling cfx::list.show()
   * body: the content
-* show(dye::R\<std::string\> (*f)(std::string), int hpadding = 2) - shows the box
-  * f: color.h dye::* function
-  * hpadding: horizontal padding 
+* show(std::string m, std::string sep = "|>" - shows the box
+  * m: the message to show
+  * sep: separator between the message and user input
+ * returns an integral value of which's value is the index selected by the user
 
 ```cpp
 // example
