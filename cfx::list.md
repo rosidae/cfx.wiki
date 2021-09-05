@@ -5,7 +5,7 @@ list thing
 functions
 * list(std::vector\<std::string\> l) - initializes the list that shows when calling cfx::list.show()
   * body: the content
-* show(std::string m, std::string sep = "|>" - shows the box
+* show(std::string m, std::string sep = "|>") - shows the box
   * m: the message to show
   * sep: separator between the message and user input
    * returns an integral value of which's value is the index selected by the user
