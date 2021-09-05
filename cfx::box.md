@@ -1,4 +1,4 @@
-# cfx::sec
+# cfx::box
 
 box thing
 
