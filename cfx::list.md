@@ -8,7 +8,7 @@ functions
 * show(std::string m, std::string sep = "|>" - shows the box
   * m: the message to show
   * sep: separator between the message and user input
- * returns an integral value of which's value is the index selected by the user
+   * returns an integral value of which's value is the index selected by the user
 
 ```cpp
 // example
